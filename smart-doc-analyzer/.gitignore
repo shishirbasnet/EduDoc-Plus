@@ -1,0 +1,13 @@
+model
+myenv/
+backend/myenv/
+venv/
+.env
+services/pgdata
+
+__pycache__/
+*.pyc
+node_modules/
+.next/
+.ipynb_checkpoints/
+*.log
